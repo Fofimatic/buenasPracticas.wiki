@@ -23,15 +23,13 @@
 <ul>
 <li>
 <p>❌ Mal: <code>// Establece el valor a 10</code></p>
-<p>powerfx</p>
-<p>Copy</p>
+
 <pre><code>Set(varTotal, 10);
 </code></pre>
 </li>
 </ul>
 <p>✔ <strong>Usar secciones para código complejo</strong></p>
-<p>powerfx</p>
-<p>Copy</p>
+
 <pre><code>// ------ INICIALIZACIÓN DE DATOS ------
 ClearCollect(colClientes, Filter(DataSource, Status = &quot;Activo&quot;));
 
@@ -58,14 +56,12 @@ Función | CalcularTotal() | Verbo + Objeto
 <hr>
 <h2><strong>6. Ejemplos Comparativos</strong></h2>
 <h3><strong>Código Confuso</strong></h3>
-<p>powerfx</p>
-<p>Copy</p>
+
 <pre><code>Set(x, 5); // Asigna 5
 If(x &gt; 3, y = &quot;Aprobado&quot;, y = &quot;Rechazado&quot;);
 </code></pre>
 <h3><strong>Código Optimizado</strong></h3>
-<p>powerfx</p>
-<p>Copy</p>
+
 <pre><code>// Evalúa si el puntaje supera el mínimo requerido
 Set(varPuntaje, 5);
 Set(varResultado, If(varPuntaje &gt; 3, &quot;Aprobado&quot;, &quot;Rechazado&quot;));
@@ -131,10 +127,7 @@ Este documento recopila las mejores prácticas para desarrollar soluciones en *
 
 - ❌ Mal: `// Establece el valor a 10`
     
-    powerfx
-    
-    Copy
-    
+
     ```
     Set(varTotal, 10);
     ```
@@ -142,9 +135,7 @@ Este documento recopila las mejores prácticas para desarrollar soluciones en *
 
 ✔ **Usar secciones para código complejo**
 
-powerfx
 
-Copy
 
 ```
 // ------ INICIALIZACIÓN DE DATOS ------
@@ -189,9 +180,7 @@ If(CountRows(colClientes) = 0, Notify("No hay registros"));
 
 ### **Estructura Recomendada**
 
-powerfx
 
-Copy
 
 ```
 /*
