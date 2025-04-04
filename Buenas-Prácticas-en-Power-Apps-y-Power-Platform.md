@@ -17,6 +17,9 @@ Bienvenido a la wiki de Buenas Prácticas para el desarrollo en Power Apps y Pow
 - **Uso de Plantillas:**  
   Se recomienda emplear la plantilla “Screen” para la creación de pantallas, evitando usar plantillas como “Black” que pueden no ajustarse a los lineamientos visuales establecidos.
 
+![image](https://github.com/user-attachments/assets/39ab106a-a927-4dbd-8259-7190bdc57bdb)
+
+
 ### 2.2 Configuración Inicial en OnStart
 
 Para darle consistencia al formato y parametrizar una paleta de colores, es ideal configurar las variables globales en el `OnStart`. A modo de ejemplo, se puede iniciar la aplicación con la siguiente configuración:
