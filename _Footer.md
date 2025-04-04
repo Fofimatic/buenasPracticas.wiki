@@ -1,5 +1,6 @@
 ---
 
+
 ### 🏢 Fofimatic  
 **📄 Wiki de Buenas Prácticas en Power Platform**  
 Creado con 💡 por **Franklin Antonio Ramírez Herazo**  
