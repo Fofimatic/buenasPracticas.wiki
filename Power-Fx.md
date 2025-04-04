@@ -54,7 +54,7 @@ Función | CalcularTotal() | Verbo + Objeto
 
 
 <hr>
-<h2><strong>6. Ejemplos Comparativos</strong></h2>
+<h2><strong>4. Ejemplos Comparativos</strong></h2>
 <h3><strong>Código Confuso</strong></h3>
 
 <pre><code>Set(x, 5); // Asigna 5
@@ -67,7 +67,7 @@ Set(varPuntaje, 5);
 Set(varResultado, If(varPuntaje &gt; 3, &quot;Aprobado&quot;, &quot;Rechazado&quot;));
 </code></pre>
 <hr>
-<h2><strong>7. Recomendaciones Finales</strong></h2>
+<h2><strong>5. Recomendaciones Finales</strong></h2>
 <ul>
 <li><strong>Power Automate</strong>:
 <ul>
